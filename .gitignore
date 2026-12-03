@@ -17,7 +17,9 @@ eggs/
 lib/
 lib64/
 parts/
-sdist/
+sdist/The vehicle starts at the Depot, visits locations A–E exactly once and returns to the Depot. Each chromosome is a permutation of the five locations and the fitness is the total route distance (lower is better).
+
+
 var/
 wheels/
 share/python-wheels/
@@ -221,3 +223,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Jupyter Nodebook Cache
+.jupyter
